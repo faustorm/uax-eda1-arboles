@@ -30,3 +30,15 @@ graph4.add_edges_from([(1, 2), (1, 3), (2, 4), (2, 5),(7,8),(5,6), (6,7),(1,4),(
 nx.draw(graph4, with_labels=True)
 plt.show()
 print(f"Grafo 4 {is_tree(graph4)}")
+
+
+numero_nodos = 15
+graph5 = nx.complete_graph(range(numero_nodos))
+nx.draw(graph5, with_labels=True)
+plt.show()
+print(f"Grafo 5 {is_tree(graph5)} ")
+
+graph6 = nx.path_graph(10)
+nx.draw(graph6, with_labels=True)
+plt.show()
+print(f"Grafo 6 {is_tree(graph6)} ")
